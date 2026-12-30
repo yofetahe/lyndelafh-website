@@ -192,6 +192,14 @@
 
 /* Mobile responsive */
 @media (max-width: 768px) {
+  .faq-desktop {
+    display: none;
+  }
+
+  .faq-mobile {
+    display: block;
+  }
+  
   .faq-questions {
     height: 300px;
     overflow-y: auto;

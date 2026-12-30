@@ -1,4 +1,6 @@
-import React, { useState } from "react";
+import "./FAQSection.css";
+import { FAQTwoColumn } from "./FAQTwoColumn";
+import { FAQAccordion } from "./FAQAccordion";
 
 const faqsData = [
   {
@@ -65,90 +67,235 @@ const faqsData = [
     answer:
       "Family and friends are always welcome! Our standard visiting hours are daily from 9:00 AM to 6:00 PM, though we can easily accommodate flexible visit arrangements to fit your family's schedule.",
   },
+  {
+    question: "How much does it cost to live at Lyndel Adult Family Home?",
+    answer: `
+          
+        <p>
+          Our monthly rates generally range from
+          <strong>$6,000 to $12,000</strong>, depending on room selection,
+          individual care needs, and the level of assistance and supervision required.
+        </p>
+
+        <br/>
+        <p>For general guidance, our starting rates are:</p>
+
+        <br/>
+        <table>
+          <thead>
+            <tr>
+              <th>Room Type and Care Level</th>
+              <th>Starting Monthly Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Shared Room – Basic Care</td>
+              <td>$6,000</td>
+            </tr>
+            <tr>
+              <td>Shared Room – Moderate Care</td>
+              <td>$7,000</td>
+            </tr>
+            <tr>
+              <td>Private Room – Basic Care</td>
+              <td>$7,000</td>
+            </tr>
+            <tr>
+              <td>Private Room – Moderate Care</td>
+              <td>$8,000</td>
+            </tr>
+            <tr>
+              <td>Private Room – Higher Care Needs</td>
+              <td>$9,500+</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <br/>
+        <p>
+          These are starting rates, not guaranteed prices. Your loved one's
+          final monthly rate will be determined after an individual assessment
+          and discussion of their care needs and room preferences.
+        </p>
+      
+    `},
+  {
+    question: "What is included in the monthly rate?",
+    answer: `
+    <p>Our monthly rate includes:</p>
+
+    <ul>
+      <li>* Private or shared room accommodation, depending on the selected room.</li>
+      <li>* Daily meals and food.</li>
+      <li>* Assistance with personal care and activities of daily living.</li>
+      <li>* Medication management and supervision.</li>
+      <li>* Daily care, supervision, and safety monitoring.</li>
+      <li>* Activities and opportunities for social engagement.</li>
+    </ul>
+
+    <br/>
+    <p>
+      Some services and supplies may involve additional fees, including
+      admission and annual assessment fees, nurse delegation services
+      when applicable, and personal care or hygiene supplies.
+      We explain applicable additional costs before admission.
+    </p>
+  `},
+  {
+    question: "What is the difference between Basic Care and Moderate Care?",
+    answer: `
+    <p>
+      We consider the amount of assistance, supervision, and caregiver
+      time a resident needs when determining their care level.
+    </p>
+
+    <br />
+    <b>Basic Care</b>
+
+    <p>
+      Basic Care is generally appropriate for residents who are mostly
+      independent with daily activities but need occasional assistance,
+      reminders, or supervision.
+    </p>
+
+    <ul>
+      <li>* Mostly independent with walking and transferring.</li>
+      <li>* Needs occasional reminders for bathing, dressing, or grooming.</li>
+      <li>* Eats independently once meals are prepared.</li>
+      <li>* Needs routine medication management.</li>
+      <li>* Benefits from general supervision and safety monitoring.</li>
+      <li>* Requires limited hands-on assistance with daily activities.</li>
+    </ul>
+
+    <br/>
+    <b>Moderate Care</b>
+
+    <p>
+      Moderate Care is generally appropriate for residents who need
+      regular hands-on assistance with several daily activities or
+      more frequent supervision.
+    </p>
+
+    <ul>
+      <li>* Regular assistance with bathing, dressing, or grooming.</li>
+      <li>* Assistance or reminders with toileting and incontinence care.</li>
+      <li>* Frequent reminders, redirection, or supervision due to memory impairment.</li>
+      <li>* Assistance with walking or transferring.</li>
+      <li>* Regular medication management and monitoring.</li>
+      <li>* Frequent reminders or assistance with meals and hydration.</li>
+    </ul>
+
+    <br/>
+    <b>Higher Care Needs</b>
+
+    <p>
+      Higher Care Needs generally describes residents who require
+      more extensive or frequent assistance and supervision.
+    </p>
+
+    <ul>
+      <li>* Extensive assistance with multiple daily activities.</li>
+      <li>* Significant mobility or transfer assistance.</li>
+      <li>* Frequent incontinence care and personal hygiene assistance.</li>
+      <li>* Close supervision due to cognitive impairment or safety concerns.</li>
+      <li>* More complex care routines or additional monitoring.</li>
+    </ul>
+
+    <br/>
+    <p>
+      These descriptions are general guidelines to help families
+      understand our pricing. They are not official state-defined
+      care categories.
+    </p>
+    `
+  },
+  {
+    question: "How do you determine a resident's care level and monthly rate?",
+    answer: `
+      <p>
+        Before admission, we conduct an individual assessment to understand
+        the resident's abilities, preferences, health-related care needs,
+        and daily routines.
+      </p>
+
+      <br/>
+      <p>We consider factors such as:</p>
+
+      <ul>
+        <li>* Mobility, walking, and transfer assistance.</li>
+        <li>* Bathing, dressing, grooming, and personal hygiene.</li>
+        <li>* Toileting and incontinence care.</li>
+        <li>* Memory, communication, and supervision needs.</li>
+        <li>* Medication management and nurse delegation needs, when applicable.</li>
+        <li>* Eating, meal assistance, and hydration.</li>
+        <li>* Frequency of assistance during the day and night.</li>
+      </ul>
+
+      <br/>
+      <p>
+        The assessment helps us determine the appropriate care services
+        and monthly rate. A medical diagnosis alone does not determine
+        the price; we consider each resident's actual care needs.
+      </p>
+    `
+  },
+  {
+    question: "Can the monthly rate change if my loved one's care needs increase?",
+    answer: `
+      <p>
+        Yes. If a resident's care needs change over time, we may need to
+        reassess their services and monthly rate. We discuss any proposed
+        changes with the resident or their representative and explain
+        the reasons before making adjustments.
+      </p>
+    `
+  },
+  {
+    question: "Do you offer private and shared rooms?",
+    answer: `
+      <p>
+        Yes. Lyndel Adult Family Home offers both private and shared
+        room options. Pricing depends on the room selected and the
+        resident's individual care needs. We encourage families to
+        schedule a tour to see the available accommodations.
+      </p>
+    `
+  },
+  {
+    question: "How can I get an exact monthly price?",
+    answer: `
+      <p>
+        The best way to receive an accurate estimate is to contact us
+        and schedule a conversation or tour. We will learn about your
+        loved one's care needs, discuss room availability, and explain
+        the expected monthly cost and any additional fees.
+      </p>
+
+      <br/>
+      <p>
+        <strong>
+          Contact Lyndel Adult Family Home to schedule a visit and learn
+          how we can support your loved one.
+        </strong>
+      </p>
+    `
+  }  
 ];
-export default function FAQAccordion() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
-  const toggleAccordion = (index: number) => {
-    setOpenIndex(openIndex === index ? null : index);
-  };
-
+export default function FAQSection() {
   return (
-    // <section id="faq" className="bg-sage-50 py-24 sm:py-32">
-    <section id="faq" className="w-full bg-slate-50 py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-10">
-          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-            Frequently Asked Questions
-          </h2>
-          <p className="mt-2 text-sm sm:text-base text-slate-600">
-            Got questions? We’ve got answers.
-          </p>
-        </div>
+    <section className="faq-section">
+      {/* Desktop: Two-column FAQ */}
+      <div className="faq-desktop">
+        <FAQTwoColumn faqsData={faqsData} />
+      </div>
 
-        <div className="space-y-4">
-          {faqsData.map((faq, index) => {
-            const isOpen = openIndex === index;
-            return (
-              <div
-                key={index}
-                className="bg-white border border-slate-200 rounded-lg shadow-sm transition-all overflow-hidden"
-              >
-                <button
-                  onClick={() => toggleAccordion(index)}
-                  className="w-full flex justify-between items-center py-4 px-5 sm:py-5 sm:px-6 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
-                  aria-expanded={isOpen}
-                >
-                  {/* <span className="font-medium text-slate-900 text-sm sm:text-base">
-                    {faq.question}
-                  </span> */}
-                  <div 
-                    className="font-medium text-slate-900 text-sm sm:text-base list-decimal list-inside [&>ol]:list-decimal [&>ol]:list-inside [&>ol]:pl-4"
-                    dangerouslySetInnerHTML={{ __html: faq.question }}
-                  />
-                  <span
-                    className={`ml-6 flex-shrink-0 transform transition-transform duration-200 text-slate-500 ${
-                      isOpen ? "rotate-180" : "rotate-0"
-                    }`}
-                  >
-                    <svg
-                      className="w-5 h-5"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M19 9l-7 7-7-7"
-                      />
-                    </svg>
-                  </span>
-                </button>
-
-                <div
-                  className={`transition-all duration-300 ease-in-out grid ${
-                    isOpen
-                      ? "grid-rows-[1fr] opacity-100"
-                      : "grid-rows-[0fr] opacity-0"
-                  }`}
-                >
-                  <div className="overflow-hidden">
-                    {/* <div className="p-5 sm:p-6 pt-0 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100">
-                      {faq.answer}
-                    </div> */}
-                    <div 
-                      className="p-5 sm:p-6 pt-0 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100"
-                      dangerouslySetInnerHTML={{ __html: faq.answer }}
-                    />
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
+      {/* Mobile: Accordion FAQ */}
+      <div className="faq-mobile">
+        <FAQAccordion faqsData={faqsData} />
       </div>
     </section>
   );
 }
+

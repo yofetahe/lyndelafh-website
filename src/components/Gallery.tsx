@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import LivingRoom3 from '../assets/LivingRoom3.jpeg';
 import Kitchen from '../assets/Kitchen.jpeg';
+import BedRoomA from '../assets/SharedRoomA.jpeg';
 import BedRoomB from '../assets/BedRoomB.png';
 import BedRoomC from '../assets/BedRoomC.png';
 import BedRoomD from '../assets/BedRoomD.png';
@@ -12,6 +13,7 @@ import Front2 from '../assets/Front2.jpeg';
 const images = [
   { src: LivingRoom3, alt: 'Lyndel Adult Family Home living room in Lynnwood WA', span: 'lg:col-span-2 lg:row-span-2' },
   { src: Kitchen, alt: 'Modern, clean, and accessible kitchen area for residents at Lyndel Adult Family Home', span: '' },
+  { src: BedRoomA, alt: 'Shared bedroom with large window and comfortable layout at Lyndel senior care', span: '' },
   { src: BedRoomB, alt: 'Private resident bedroom with large window and comfortable layout at Lyndel senior care', span: '' },
   { src: BedRoomC, alt: 'Cozy, fully furnished private room for senior residents in Lynnwood WA', span: '' },
   { src: BedRoomD, alt: 'Bright and accessible assisted living bedroom interior at Lyndel AFH', span: '' },

@@ -285,7 +285,7 @@ const faqsData = [
 
 export default function FAQSection() {
   return (
-    <section className="faq-section">
+    <section id="faq" className="faq-section">
       {/* Desktop: Two-column FAQ */}
       <div className="faq-desktop">
         <FAQTwoColumn faqsData={faqsData} />

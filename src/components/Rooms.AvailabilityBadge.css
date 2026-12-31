@@ -1,0 +1,23 @@
+.availability {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.availability.available {
+  background: #e8f3e7;
+  color: #356b39;
+}
+
+.availability.occupied {
+  background: #eeeeec;
+  color: #666b65;
+}
+
+.availability.pending {
+  background: #fff2dc;
+  color: #94651d;
+}
